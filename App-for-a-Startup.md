@@ -1,2 +1,2 @@
-We are creating app for a startup
+Trial Page
 [AppsArmy](http://appsarmy.com)
